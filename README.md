@@ -14,6 +14,7 @@ I work on **guidance, navigation and control**: dynamic modeling, controller des
 | Project | Area | What I did |
 |---|---|---|
 | [**IR Seeker Simulator**](https://github.com/mohamed-ashry21/ir-seeker-simulator) | Signal processing · Simulation | Reticle-based IR seeker models, FFT spectral analysis of the modulated detector signal, photodiode rig for validation |
+| [**Solid Rocket Motor Thrust Stand**](https://github.com/mohamed-ashry21/thrust-stand) | Test equipment · Data acquisition | Team project (The Odyssey): horizontal static-test stand with load-cell thrust and chamber-pressure acquisition, Wi-Fi arming with safety interlocks, for KNSU burning-rate characterization |
 | [**Minimal Open-Source Flight Stack**](https://github.com/mohamed-ashry21/flight-stack-pil) | Flight software · Control | Modified a minimal open-source flight-control stack and tested it processor-in-the-loop |
 | [**Two-Motor Balancing Arm**](https://github.com/mohamed-ashry21/balancing-arm-hil) | Modeling · Control | Modeled the dynamics, designed the controller in Simulink and validated it hardware-in-the-loop |
 | [**Cone Detection from Vehicle Video**](https://github.com/mohamed-ashry21/cone-detection-yolo) | Computer vision | Combined HSV color segmentation with YOLO detection in Python to detect cones and recover the path |
