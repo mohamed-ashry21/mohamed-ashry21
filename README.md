@@ -19,7 +19,7 @@ I work on **guidance, navigation and control**: dynamic modeling, controller des
 | [**Two-Motor Balancing Arm**](https://github.com/mohamed-ashry21/balancing-arm-hil) | Modeling · Control | Modeled the dynamics, designed the controller in Simulink and validated it hardware-in-the-loop |
 | [**Cone Detection from Vehicle Video**](https://github.com/mohamed-ashry21/cone-detection-yolo) | Computer vision | Combined HSV color segmentation with YOLO detection in Python to detect cones and recover the path |
 | [**SSTL Multi-Mission Rover**](https://github.com/mohamed-ashry21/sstl-robotics) | Embedded robotics · LabVIEW | Arduino rover with three missions (LabVIEW color detection, IR path following, nRF24L01 radio control) and a hand-held Arduino Nano remote |
-| [**Long-Endurance Delivery UAV**](https://github.com/mohamed-ashry21/delivery-uav-cad) | Aircraft design | Designed the complete CAD model of the team's fixed-wing UAV for a Design/Build/Fly competition |
+| [**Falcon Force Delivery UAV**](https://github.com/mohamed-ashry21/delivery-uav-cad) | Aircraft CAD · FEA | Complete SolidWorks model, drawings and laser-cut files of a DBF delivery UAV, plus SolidWorks Simulation of the wing, motor mount and spar holders |
 
 ## 🧰 Tools & technologies
 
