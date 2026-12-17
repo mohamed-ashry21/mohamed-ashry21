@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Mohamed Ashraf Abdelgawad 👋
 
-<!--
-**mohamed-ashry21/mohamed-ashry21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aerospace Engineering student at Cairo University** (expected 2027) and **GNC team member at UDC**, Cairo University's Unmanned Aerial Vehicles Development Centre.
 
-Here are some ideas to get you started:
+I work on **guidance, navigation and control**: dynamic modeling, controller design, and validating it on real hardware through **hardware-in-the-loop (HIL)** and **processor-in-the-loop (PIL)** testing. I also build simulation and signal-processing tools in Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently working on
+
+- **Infrared seeker simulation** (graduation project, 2026–2027): a Python simulator of reticle-based IR seekers covering four reticle types, with FFT-based analysis of AM and FM reticle modulation, validated against real signals from a photodiode rig I'm designing.
+- **GNC at UDC**: dynamic modeling, controller design and HIL testing for UAV systems.
+
+## 🛠️ Projects
+
+| Project | Area | What I did |
+|---|---|---|
+| **IR Seeker Simulator** | Signal processing · Simulation | Reticle-based IR seeker models, FFT spectral analysis of the modulated detector signal, photodiode rig for validation |
+| **Minimal Open-Source Flight Stack** | Flight software · Control | Modified a minimal open-source flight-control stack and tested it processor-in-the-loop |
+| **Two-Motor Balancing Arm** | Modeling · Control | Modeled the dynamics, designed the controller in Simulink and validated it hardware-in-the-loop |
+| **Cone Detection from Vehicle Video** | Computer vision | Combined HSV color segmentation with YOLO detection in Python to detect cones and recover the path |
+| **SSTL Multi-Mission Robotics** | Embedded robotics | Built three Arduino robots: a line follower, a LabVIEW color-detecting rover and an nRF RC car |
+| **Long-Endurance Delivery UAV** | Aircraft design | Designed the complete CAD model of the team's fixed-wing UAV for a Design/Build/Fly competition |
+
+## 🧰 Tools & technologies
+
+**Programming:** Python · C++<br>
+**Modeling, control & signal processing:** MATLAB · Simulink · LabVIEW<br>
+**CAD, simulation & optical design:** SolidWorks · SolidWorks Simulation · Ansys · Zemax OpticStudio
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logoColor=white)
+![Simulink](https://img.shields.io/badge/Simulink-E16737?style=flat&logoColor=white)
+![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=flat&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-D52B1E?style=flat&logoColor=white)
+![Ansys](https://img.shields.io/badge/Ansys-FFB71B?style=flat&logo=ansys&logoColor=black)
+
+## 🎓 Background
+
+- **B.Sc. Aerospace Engineering**, Cairo University (expected 2027). Relevant coursework: Digital Control, Control Systems Analysis & Design, Aircraft Dynamics & Stability, Measurement & Data Processing, Control Systems for Aeronautical & Space Vehicles
+- **EgyptAir** training (2026): Airframe & Power Plant Training, and Basic Indoctrination for Undergraduate Aeronautical/Mechanical Engineers
+
+## 📫 Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-ashraf-2868a1339)
+
+📍 Giza, Egypt · 🗣️ Arabic (native), English (C1)
