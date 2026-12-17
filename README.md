@@ -13,12 +13,12 @@ I work on **guidance, navigation and control**: dynamic modeling, controller des
 
 | Project | Area | What I did |
 |---|---|---|
-| **IR Seeker Simulator** | Signal processing · Simulation | Reticle-based IR seeker models, FFT spectral analysis of the modulated detector signal, photodiode rig for validation |
-| **Minimal Open-Source Flight Stack** | Flight software · Control | Modified a minimal open-source flight-control stack and tested it processor-in-the-loop |
-| **Two-Motor Balancing Arm** | Modeling · Control | Modeled the dynamics, designed the controller in Simulink and validated it hardware-in-the-loop |
-| **Cone Detection from Vehicle Video** | Computer vision | Combined HSV color segmentation with YOLO detection in Python to detect cones and recover the path |
-| **SSTL Multi-Mission Robotics** | Embedded robotics | Built three Arduino robots: a line follower, a LabVIEW color-detecting rover and an nRF RC car |
-| **Long-Endurance Delivery UAV** | Aircraft design | Designed the complete CAD model of the team's fixed-wing UAV for a Design/Build/Fly competition |
+| [**IR Seeker Simulator**](https://github.com/mohamed-ashry21/ir-seeker-simulator) | Signal processing · Simulation | Reticle-based IR seeker models, FFT spectral analysis of the modulated detector signal, photodiode rig for validation |
+| [**Minimal Open-Source Flight Stack**](https://github.com/mohamed-ashry21/flight-stack-pil) | Flight software · Control | Modified a minimal open-source flight-control stack and tested it processor-in-the-loop |
+| [**Two-Motor Balancing Arm**](https://github.com/mohamed-ashry21/balancing-arm-hil) | Modeling · Control | Modeled the dynamics, designed the controller in Simulink and validated it hardware-in-the-loop |
+| [**Cone Detection from Vehicle Video**](https://github.com/mohamed-ashry21/cone-detection-yolo) | Computer vision | Combined HSV color segmentation with YOLO detection in Python to detect cones and recover the path |
+| [**SSTL Multi-Mission Robotics**](https://github.com/mohamed-ashry21/sstl-robotics) | Embedded robotics | Built three Arduino robots: a line follower, a LabVIEW color-detecting rover and an nRF RC car |
+| [**Long-Endurance Delivery UAV**](https://github.com/mohamed-ashry21/delivery-uav-cad) | Aircraft design | Designed the complete CAD model of the team's fixed-wing UAV for a Design/Build/Fly competition |
 
 ## 🧰 Tools & technologies
 
