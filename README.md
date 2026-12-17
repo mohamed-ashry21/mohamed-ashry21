@@ -20,7 +20,7 @@ I work on **guidance, navigation and control**: dynamic modeling, controller des
 | [**Driverless Perception**](https://github.com/mohamed-ashry21/driverless-perception) | Computer vision | Formula Student cone detection with HSV segmentation, YOLOv8 object tracking and an RGB-depth overlay in Python/OpenCV |
 | [**SSTL Multi-Mission Rover**](https://github.com/mohamed-ashry21/sstl-robotics) | Embedded robotics · LabVIEW | Arduino rover with three missions (LabVIEW color detection, IR path following, nRF24L01 radio control) and a hand-held Arduino Nano remote |
 | [**Falcon Force Delivery UAV**](https://github.com/mohamed-ashry21/delivery-uav-cad) | Aircraft CAD · FEA | Complete SolidWorks model, drawings and laser-cut files of a DBF delivery UAV, plus SolidWorks Simulation of the wing, motor mount and spar holders |
-| [**Gimbal CAD Studio (AI-assisted)**](https://github.com/mohamed-ashry21/ai-assisted-gimbal-cad) | Parametric CAD · Automation | Built with an AI assistant (Claude): a parametric pan/tilt gimbal with a reticle seeker head, a browser CAD studio and a VBA macro that rebuilds it in SolidWorks |
+| [**CAD Studio: Code to SolidWorks (AI-assisted)**](https://github.com/mohamed-ashry21/cad-studio-code-to-solidworks) | Parametric CAD · Automation | Built with an AI assistant (Claude): a tool that turns Python or JavaScript design code into SolidWorks parts, assemblies and mates, with a live 3D browser studio. Example: a two-axis gimbal with a reticle seeker head |
 
 ## 🧰 Tools & technologies
 
