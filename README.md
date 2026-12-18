@@ -1,4 +1,4 @@
-# Hi, I'm Mohamed Ashraf Abdelgawad 👋
+# Hi, I'm Mohamed 👋
 
 **Aerospace Engineering student at Cairo University** (expected 2027) and **GNC team member at UDC**, Cairo University's Unmanned Aerial Vehicles Development Centre.
 
